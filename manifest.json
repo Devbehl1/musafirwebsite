@@ -1,0 +1,16 @@
+{
+  "name": "Musafir Gateaways Visa & Tours Consultancy",
+  "short_name": "Musafir Gateaways",
+  "description": "Visa assistance and domestic and international travel planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#082b62",
+  "icons": [
+    {
+      "src": "/assets/musafir-gateaways-logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

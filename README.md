@@ -21,3 +21,9 @@ Open `index.html` in a browser. Internet access is needed for the Google font an
 
 ## Important
 This is frontend-only. There is no database, admin panel, payment gateway, booking engine or form storage. Visa content describes application guidance only; requirements and decisions are set by the relevant authorities, and approval is not guaranteed. Package cards show sample inspiration; clicking a card opens details and an enquiry button that sends the customer to WhatsApp with a pre-filled message. Email links open the visitor's email app. Prices and availability are not shown as fixed because they must be confirmed directly.
+
+## SEO deployment
+- Before publishing, ensure DNS for `musafirgateaways.in` points to the hosting provider.
+- Keep `index.html`, `robots.txt`, `sitemap.xml`, and `manifest.json` in the website root.
+- Submit `https://musafirgateaways.in/sitemap.xml` in Google Search Console.
+- If the domain is also deployed with `www`, configure one canonical hostname and permanent redirects to `https://musafirgateaways.in/`.

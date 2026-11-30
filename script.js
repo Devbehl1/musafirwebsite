@@ -31,3 +31,33 @@ const menuToggle=document.getElementById("menuToggle"), nav=document.getElementB
 menuToggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",String(open));});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");}));
 document.getElementById("year").textContent=new Date().getFullYear();
+
+const inquiryMenu=document.querySelector(".inquiry-menu");
+const inquiryToggle=document.getElementById("inquiryToggle");
+const inquiryDropdown=document.getElementById("inquiryDropdown");
+
+inquiryToggle.addEventListener("click",e=>{
+  e.stopPropagation();
+  const open=inquiryMenu.classList.toggle("open");
+  inquiryToggle.setAttribute("aria-expanded",String(open));
+});
+inquiryDropdown.querySelectorAll("a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    inquiryMenu.classList.remove("open");
+    inquiryToggle.setAttribute("aria-expanded","false");
+  });
+});
+document.addEventListener("click",e=>{
+  if(!inquiryMenu.contains(e.target)){
+    inquiryMenu.classList.remove("open");
+    inquiryToggle.setAttribute("aria-expanded","false");
+  }
+});
+
+const pageLoader=document.getElementById("pageLoader");
+window.addEventListener("load",()=>{
+  window.setTimeout(()=>{
+    pageLoader.classList.add("hidden");
+    window.setTimeout(()=>pageLoader.remove(),600);
+  },900);
+});
